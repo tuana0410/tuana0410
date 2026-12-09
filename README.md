@@ -27,8 +27,7 @@ I'm a third-year Software Engineering student at Samsun University.
 On our TEKNOFEST team, Kozmos Havacılık, I set up the communication between systems and designed the ground station interface.
 I like taking an idea all the way to a working prototype, mostly on the web side.
 
-- 🔭 **working on:** _write 1 line_
-- 🌱 **learning:** _write 1 line_
+
 
 ### > missions
 
