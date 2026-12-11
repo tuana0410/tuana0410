@@ -1,75 +1,40 @@
 <div align="center">
 
-<img src="assets/avatar.png" width="150" alt="Pixel art avatar of Tuana" />
-
-```
- ═══════════════  PRESS START  ═══════════════
-```
+<img src="assets/header.svg" width="100%" alt="Player 01: Tuana Metdar, Software Engineering student at Samsun University. Main: React, TypeScript, C#. Status: learning to fine-tune small LLMs." />
 
 </div>
 
-```text
-┌─ PLAYER 01 ──────────────────────────────────
-│
-│  name    : Tuana Metdar
-│  class   : Software Engineering student, 3rd year
-│  guild   : Samsun University
-│  base    : Samsun, Türkiye
-│  main    : React / TypeScript / C#
-│  status  : > learning to fine-tune small LLMs
-│
-└──────────────────────────────────────────────
-```
-
-### > about.txt
+<img src="assets/t-about.svg" height="40" alt="about.txt" />
 
 I'm a third-year Software Engineering student at Samsun University.
 On our TEKNOFEST team, Kozmos Havacılık, I set up the communication between systems and designed the ground station interface.
 I like taking an idea all the way to a working prototype, mostly on the web side.
 
-
-
-### > missions
-
-| | mission | what happened |
-|:-:|---|---|
-| ✔ | [**bloomodoro**](https://github.com/tuana0410/bloomodoro) | A focus timer that grows a garden. Finished sessions earn coins for flowers, and friends can send each other focus challenges. React · TypeScript · Firebase |
-| ✔ | [**gorsel-sayma-bench**](https://github.com/tuana0410/gorsel-sayma-bench) | My own Turkish benchmark for vision models: 193 questions on 27 photos, 10+ models, answer key fixed before the runs. Python · Ollama |
-| ✔ | [**gpower-teardown**](https://github.com/tuana0410/gpower-teardown) | A reverse engineering sprint for a course: taking apart a clinical software to see how its modules work. Node.js |
-| ▶ | [**tuana0410.github.io**](https://github.com/tuana0410/tuana0410.github.io) | My portfolio, built like little retro windows. Always being updated. |
-
-### > achievements unlocked
-
-```text
-🏆  UDHAM R&D Incentive Award ... railway fault detection with camera + computer vision
-🚀  TEKNOFEST ................... ground station UI, Kozmos Havacılık
-💼  Internship .................. R&D department, Solvera Yazılım (summer 2026)
-```
-
-### > inventory
+<img src="assets/t-missions.svg" height="40" alt="missions" />
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,firebase,cs,dotnet,python,git,vercel&perline=10" alt="Tools I use" />
+  <a href="https://github.com/tuana0410/bloomodoro"><img src="assets/m-bloomodoro.svg" width="49%" alt="bloomodoro: a focus timer that grows a garden. React, TypeScript, Firebase." /></a>
+  <a href="https://github.com/tuana0410/gorsel-sayma-bench"><img src="assets/m-bench.svg" width="49%" alt="gorsel-sayma-bench: my own Turkish benchmark for vision models. Python, Ollama." /></a>
+  <a href="https://github.com/tuana0410/rail-defect-detection"><img src="assets/m-rail.svg" width="49%" alt="rail-defect-detection: live rail camera dashboard that flags surface defects. YOLO, OpenCV, Flask." /></a>
+  <a href="https://github.com/tuana0410/tuana0410.github.io"><img src="assets/m-portfolio.svg" width="49%" alt="tuana0410.github.io: my portfolio, built like little retro windows." /></a>
 </p>
 
-### > save points
+<img src="assets/t-achievements.svg" height="40" alt="achievements unlocked" />
 
-```text
-[ portfolio ]  tuana0410.github.io
-[ linkedin  ]  linkedin.com/in/tuana-metdar
-[ mail      ]  tmetdar@gmail.com
-```
+<img src="assets/achievements.svg" width="100%" alt="UDHAM R&D Incentive Award for railway fault detection; TEKNOFEST ground station UI with Kozmos Havacılık; R&D internship at Solvera Yazılım, summer 2026." />
+
+<img src="assets/t-inventory.svg" height="40" alt="inventory" />
 
 <p>
-  <a href="https://tuana0410.github.io">portfolio</a> ·
-  <a href="https://www.linkedin.com/in/tuana-metdar">linkedin</a> ·
-  <a href="mailto:tmetdar@gmail.com">mail</a>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,firebase,cs,dotnet,python,git,vercel&perline=10" alt="TypeScript, JavaScript, React, Node.js, Firebase, C#, .NET, Python, Git, Vercel" />
 </p>
 
-<div align="center">
+<img src="assets/t-save.svg" height="40" alt="save points" />
 
-```
- ═════════════  thanks for visiting ✦  ═════════════
-```
+<p>
+  <a href="https://tuana0410.github.io"><img src="https://img.shields.io/badge/portfolio-tuana0410.github.io-7c5cff?style=for-the-badge&labelColor=1a1230" alt="portfolio" /></a>
+  <a href="https://www.linkedin.com/in/tuana-metdar"><img src="https://img.shields.io/badge/linkedin-tuana--metdar-f472b6?style=for-the-badge&labelColor=1a1230" alt="linkedin" /></a>
+  <a href="mailto:tmetdar@gmail.com"><img src="https://img.shields.io/badge/mail-tmetdar@gmail.com-5eead4?style=for-the-badge&labelColor=1a1230" alt="mail" /></a>
+</p>
 
-</div>
+<img src="assets/footer.svg" width="100%" alt="thanks for visiting" />
